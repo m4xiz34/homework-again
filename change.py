@@ -9,7 +9,7 @@ print ("2. Cheezburger: 4 TIX")
 print ("3. Taco: 15 TIX")
 print ("4. Mango: 8 TIX")
 print()
-pc = int(input("Choose one of the items by typing in the number beside it!: "))
+pc = int(input("Choose one of the items by typing in the number beside it! (1-4 only): "))
 print()
 
 if pc == 1:
